@@ -19,6 +19,13 @@ Backlog:
 > Issues can be tagged, use them for which issue is more important
 - ToDo list
 
-Example:
+Example of Issues:
 https://github.com/CMPUT301W21T02/Kotlout/projects/1#column-12789488
-
+Example of CRC:
+https://github.com/CMPUT301F22T02/well-fed/wiki/Part-2:-CRC-Cards
+Example of UI Design:
+https://github.com/CMPUT301W21T11/Appraisal/wiki
+Docs of Wiki:
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
+Issue template: 
+https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
